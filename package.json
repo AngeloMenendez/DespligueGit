@@ -1,0 +1,32 @@
+{
+    "name": "hola-mundo-node",
+    "version": "1.0.0",
+    "description": "Mi aplicación Node.js",
+    "main": "index.js",
+    
+    "scripts": {
+  "test": "jest --detectOpenHandles"
+}
+,
+
+    "jest": {
+        "testEnvironment" : "node"
+    },
+
+    "dependencies": {
+        "express": "^4.22.1",
+        "jest": "^30.2.0",
+        "supertest": "^7.2.2"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/AngeloMenendez/practica_despliegue.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/AngeloMenendez/practica_despliegue/issues"
+    },
+    "homepage": "https://github.com/AngeloMenendez/practica_despliegue#readme"
+}
